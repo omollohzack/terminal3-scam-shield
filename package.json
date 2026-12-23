@@ -1,0 +1,25 @@
+{
+  "name": "terminal3-scam-shield",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "tsx test/scam-check.test.ts",
+    "demo": "tsx src/agent.ts",
+    "agent": "tsx src/agent.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "private": "true",
+  "dependencies": {
+    "@terminal3/t3n-sdk": "^5.50.0",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
